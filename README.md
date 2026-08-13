@@ -15,8 +15,8 @@ Chennai. Tamil and South Indian advertising, mostly.
 
 ## Currently working on
 
-Getting a Claude Code agent that produces ad creative at volume ready to
-publish. If an idea can't survive on my own brand first, I don't sell it.
+Getting flatfile-php-cms to measured test coverage. The admin templates are
+only exercised incidentally right now, and I'd rather know that than assume it. If an idea can't survive on my own brand first, I don't sell it.
 
 ## Stack
 
@@ -29,6 +29,10 @@ deliberately
   — a CMS with no database, distilled from four client builds. The data store
   can't be read over HTTP even when the `.htaccess` protecting it doesn't run.
   I shipped that bug once; this is the fix, generalised.
+- **[bulk-ads-agent](https://github.com/Subramanyam2312/bulk-ads-agent)**
+  — a Claude Code agent that turns one reference ad into fifty testable
+  variations. Deconstruct the layout, vary the message across ten angles,
+  render the matrix. The copy is the variable, not the template.
 - **[subramanyam-agency](https://github.com/Subramanyam2312/subramanyam-agency)**
   — a marketing site with a real CMS behind it, in plain PHP. Firewall, SEO
   scoring, WebP pipeline, token API. Two dependencies total.
