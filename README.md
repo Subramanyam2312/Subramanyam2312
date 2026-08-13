@@ -15,8 +15,8 @@ Chennai. Tamil and South Indian advertising, mostly.
 
 ## Currently working on
 
-Pulling a generic open-source CMS out of four production builds. If an idea
-can't survive on my own brand first, I don't sell it.
+A test suite for flatfile-php-cms. Hand-verification got it shipped; it won't
+keep it correct. If an idea can't survive on my own brand first, I don't sell it.
 
 ## Stack
 
@@ -25,6 +25,10 @@ deliberately
 
 ## Pinned work
 
+- **[flatfile-php-cms](https://github.com/Subramanyam2312/flatfile-php-cms)**
+  — a CMS with no database, distilled from four client builds. The data store
+  can't be read over HTTP even when the `.htaccess` protecting it doesn't run.
+  I shipped that bug once; this is the fix, generalised.
 - **[subramanyam-agency](https://github.com/Subramanyam2312/subramanyam-agency)**
   — a marketing site with a real CMS behind it, in plain PHP. Firewall, SEO
   scoring, WebP pipeline, token API. Two dependencies total.
