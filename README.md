@@ -15,8 +15,8 @@ Chennai. Tamil and South Indian advertising, mostly.
 
 ## Currently working on
 
-A test suite for flatfile-php-cms. Hand-verification got it shipped; it won't
-keep it correct. If an idea can't survive on my own brand first, I don't sell it.
+Getting a Claude Code agent that produces ad creative at volume ready to
+publish. If an idea can't survive on my own brand first, I don't sell it.
 
 ## Stack
 
